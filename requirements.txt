@@ -1,0 +1,12 @@
+langgraph>=0.2.0
+langchain-core>=0.3.0
+# Model adapters — the agent is model-agnostic; keep the one(s) you use.
+langchain-ollama>=0.2.0          # local models (default: qwen2.5:7b)
+langchain-google-genai>=2.0.0    # Gemini
+# langchain-anthropic>=0.3.0     # Claude (uncomment to use)
+langfuse>=2.0.0
+streamlit>=1.40.0
+pandas>=2.0.0
+scipy>=1.11.0
+python-dotenv>=1.0.0
+faker>=24.0.0
